@@ -1,0 +1,36 @@
+test_duplicate_keeps_first_and_row_numbers (test_all.TestBai1.test_duplicate_keeps_first_and_row_numbers) ... ok
+test_priority_duplicate_over_status (test_all.TestBai1.test_priority_duplicate_over_status) ... ok
+test_priority_missing_over_currency (test_all.TestBai1.test_priority_missing_over_currency) ... ok
+test_priority_negative_over_currency (test_all.TestBai1.test_priority_negative_over_currency) ... ok
+test_priority_status_over_amount (test_all.TestBai1.test_priority_status_over_amount) ... ok
+test_real_file_totals (test_all.TestBai1.test_real_file_totals) ... ok
+test_unsupported_currency (test_all.TestBai1.test_unsupported_currency) ... ok
+test_usd_conversion (test_all.TestBai1.test_usd_conversion) ... ok
+test_zero_is_valid (test_all.TestBai1.test_zero_is_valid) ... ok
+test_bad_item_does_not_stop_array (test_all.TestV1.test_bad_item_does_not_stop_array) ... ok
+test_cap (test_all.TestV1.test_cap) ... ok
+test_discount_not_on_shipping (test_all.TestV1.test_discount_not_on_shipping) ... ok
+test_error_has_only_id_and_error (test_all.TestV1.test_error_has_only_id_and_error) ... ok
+test_extra_fields_ignored (test_all.TestV1.test_extra_fields_ignored) ... ok
+test_free_shipping_boundary (test_all.TestV1.test_free_shipping_boundary) ... ok
+test_invalid_inputs (test_all.TestV1.test_invalid_inputs) ... ok
+test_max_value_ok (test_all.TestV1.test_max_value_ok) ... ok
+test_missing_fields (test_all.TestV1.test_missing_fields) ... ok
+test_non_object_item (test_all.TestV1.test_non_object_item) ... ok
+test_samples (test_all.TestV1.test_samples) ... ok
+test_threshold_is_strict (test_all.TestV1.test_threshold_is_strict) ... ok
+test_voucher_always_zero (test_all.TestV1.test_voucher_always_zero) ... ok
+test_backward_compat_random (test_all.TestV2.test_backward_compat_random)
+Khi eligible == subtotal, v2 phải cho đúng kết quả như v1 (kiểm tra 20.000 ca ngẫu nhiên). ... ok
+test_cap_uses_eligible (test_all.TestV2.test_cap_uses_eligible) ... ok
+test_discount_uses_eligible (test_all.TestV2.test_discount_uses_eligible) ... ok
+test_eligible_equals_subtotal_boundaries (test_all.TestV2.test_eligible_equals_subtotal_boundaries) ... ok
+test_eligible_invalid (test_all.TestV2.test_eligible_invalid) ... ok
+test_eligible_missing (test_all.TestV2.test_eligible_missing) ... ok
+test_free_ship_and_total_use_full_subtotal (test_all.TestV2.test_free_ship_and_total_use_full_subtotal) ... ok
+test_samples (test_all.TestV2.test_samples) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.072s
+
+OK
